@@ -1,0 +1,170 @@
+.schedule-panel {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.schedule-panel .section-header {
+  margin-bottom: 20px;
+}
+
+.dates-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.date-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 40px;
+  height: 80px;
+  border-radius: 40px;
+  background: #F0F2F5;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.date-pill:hover {
+  background: #e4e7ec;
+}
+
+.date-pill .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #D1D5DB;
+}
+
+.date-pill .day-num {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.date-pill.active {
+  background: var(--primary);
+  box-shadow: 0 4px 12px rgba(43,82,255,0.3);
+}
+
+.date-pill.active .dot {
+  background: white;
+}
+
+.date-pill.active .day-num {
+  color: white;
+}
+
+.doctors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.doctor-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 50px;
+}
+
+.doc-info-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doc-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.doc-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-text h4 {
+  margin: 0 0 2px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.doc-text p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.doc-more {
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.issue-found-card {
+  margin-top: auto;
+  background: linear-gradient(180deg, rgba(20,20,30,0.9) 0%, rgba(10,10,15,1) 100%), url('https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=400&q=80') center/cover;
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.issue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.issue-header h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.action-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.issue-tags {
+  display: flex;
+  gap: 8px;
+}
+
+.issue-tag {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
